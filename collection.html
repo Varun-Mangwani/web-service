@@ -1,0 +1,385 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Collection | Krishnamm Jewellers</title>
+  <meta name="description" content="Explore the curated heritage collection of Krishnamm Jewellers — handcrafted masterpieces, bespoke commissions, and authentic Nathdwara artistry." />
+  <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1" />
+  <link rel="canonical" href="https://krishnammjewellers.com/collection.html" />
+  <link rel="icon" type="image/png" href="krishnam.png" />
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="Collection | Krishnamm Jewellers" />
+  <meta property="og:description" content="Explore the curated heritage collection of Krishnamm Jewellers — handcrafted masterpieces with live stock availability and WhatsApp concierge." />
+  <meta property="og:url" content="https://krishnammjewellers.com/collection.html" />
+  <meta property="og:site_name" content="Krishnamm Jewellers" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="Collection | Krishnamm Jewellers" />
+  <meta name="twitter:description" content="Browse handcrafted Pichwai paintings and heritage masterpieces by Krishnamm Jewellers." />
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "CollectionPage",
+        "name": "Krishnamm Jewellers Collection",
+        "url": "https://krishnammjewellers.com/collection.html",
+        "isPartOf": { "@type": "WebSite", "name": "Krishnamm Jewellers", "url": "https://krishnammjewellers.com/" }
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://krishnammjewellers.com/" },
+          { "@type": "ListItem", "position": 2, "name": "Collection", "item": "https://krishnammjewellers.com/collection.html" }
+        ]
+      }
+    ]
+  }
+  </script>
+
+  <link href="https://fonts.googleapis.com" rel="preconnect" />
+  <link crossorigin href="https://fonts.gstatic.com" rel="preconnect" />
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap" rel="stylesheet" />
+  <script src="https://cdn.tailwindcss.com?plugins=forms"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            surface: "#fff9ee",
+            "surface-bright": "#fffdf8",
+            "surface-container-low": "#faf3e5",
+            primary: "#775a19",
+            "primary-container": "#c5a059",
+            "on-background": "#1e1b13",
+            "on-surface-variant": "#4e4639",
+            "inverse-surface": "#333027",
+            "primary-fixed": "#ffdea5"
+          },
+          fontFamily: {
+            display: ["Playfair Display", "serif"],
+            body: ["Montserrat", "sans-serif"]
+          },
+          spacing: {
+            // Strict 8px grid tokens
+            "g-1": "8px",
+            "g-2": "16px",
+            "g-3": "24px",
+            "g-4": "32px",
+            "g-6": "48px",
+            "g-8": "64px",
+            "g-12": "96px"
+          }
+        }
+      }
+    };
+  </script>
+</head>
+<body class="bg-surface text-on-background font-body min-h-screen flex flex-col">
+  <!-- Navbar (8px grid) -->
+  <nav class="sticky top-0 z-50 bg-surface/90 backdrop-blur-md border-b border-primary/20">
+    <div class="max-w-[1360px] mx-auto px-g-3 md:px-g-6 py-g-2 flex items-center justify-between gap-g-2">
+      <a href="index.html" class="font-display text-xl md:text-2xl text-primary tracking-tight font-semibold whitespace-nowrap">KRISHNAMM JEWELLERS</a>
+      <div class="hidden md:flex items-center gap-g-4 text-[11px] uppercase tracking-[0.2em] font-semibold">
+        <a href="index.html" class="text-on-surface-variant hover:text-primary transition-colors">Home</a>
+        <a href="collection.html" class="text-primary border-b border-primary pb-0.5">Collection</a>
+        <a href="about.html" class="text-on-surface-variant hover:text-primary transition-colors">About Us</a>
+        <a href="contact.html" class="text-on-surface-variant hover:text-primary transition-colors">Contact</a>
+      </div>
+      <div class="flex items-center gap-g-2">
+        <button onclick="toggleCart(true)" class="relative text-primary hover:scale-105 transition-transform p-g-1" aria-label="Open Cart">
+          <span class="material-symbols-outlined">shopping_cart</span>
+          <span id="cartCount" class="absolute -top-0.5 -right-0.5 w-4 h-4 rounded-full bg-primary text-white text-[10px] font-bold flex items-center justify-center">0</span>
+        </button>
+      </div>
+    </div>
+    <!-- Mobile nav -->
+    <div class="md:hidden flex justify-center gap-g-3 pb-g-2 px-g-2 text-[10px] uppercase tracking-[0.18em] font-semibold border-t border-primary/10 pt-g-1">
+      <a href="index.html" class="text-on-surface-variant">Home</a>
+      <a href="collection.html" class="text-primary">Collection</a>
+      <a href="about.html" class="text-on-surface-variant">About Us</a>
+      <a href="contact.html" class="text-on-surface-variant">Contact</a>
+    </div>
+  </nav>
+
+  <!-- Cart Drawer -->
+  <div id="cartDrawer" class="fixed right-0 top-0 h-full w-full md:w-96 z-[60] bg-surface-bright/95 backdrop-blur-xl border-l border-primary/20 shadow-2xl translate-x-full transition-transform duration-300 flex flex-col p-g-4">
+    <div class="flex justify-between items-center mb-g-3">
+      <div>
+        <h3 class="font-display text-2xl text-primary">Your Gallery</h3>
+        <p class="text-xs text-on-surface-variant/70">Curated selection</p>
+      </div>
+      <button onclick="toggleCart(false)" class="text-primary"><span class="material-symbols-outlined">close</span></button>
+    </div>
+    <div id="cartItems" class="flex-1 overflow-y-auto space-y-g-2"></div>
+    <div class="border-t border-primary/15 pt-g-3 mt-g-2">
+      <div class="flex justify-between font-display text-xl mb-g-2">
+        <span>Total</span>
+        <span id="cartTotal">₹0</span>
+      </div>
+      <button onclick="checkoutWhatsApp()" class="w-full bg-primary text-white py-g-2 text-[11px] uppercase tracking-[0.2em] font-semibold hover:bg-primary-container transition-colors flex items-center justify-center gap-g-1">
+        <span class="material-symbols-outlined text-base">chat</span>
+        Order on WhatsApp
+      </button>
+    </div>
+  </div>
+
+  <!-- Header -->
+  <header class="pt-g-8 pb-g-6 px-g-3 md:px-g-6 text-center bg-surface-container-low border-b border-primary/10">
+    <div class="max-w-[800px] mx-auto space-y-g-2">
+      <span class="text-[11px] uppercase tracking-[0.28em] text-primary font-semibold block" data-site-key="collection_badge">Sacred Gallery</span>
+      <h1 class="font-display text-4xl md:text-6xl leading-tight" data-site-key="collection_title">Our Featured Masterpieces</h1>
+      <div class="w-20 h-[1px] bg-primary mx-auto"></div>
+      <p class="text-sm md:text-base text-on-surface-variant leading-relaxed" data-site-key="collection_subtitle">
+        Explore handcrafted heritage pieces created with natural pigments, precious detail, and timeless devotion.
+      </p>
+    </div>
+  </header>
+
+  <!-- Filter Toolbar (8px grid) -->
+  <section class="max-w-[1360px] w-full mx-auto px-g-3 md:px-g-6 py-g-4">
+    <div class="bg-surface-bright border border-primary/15 p-g-3 flex flex-col lg:flex-row gap-g-3 items-stretch lg:items-center justify-between shadow-sm">
+      <div id="categoryFilters" class="flex flex-wrap gap-g-1"></div>
+      <div class="flex flex-col sm:flex-row gap-g-2">
+        <input id="searchInput" type="search" placeholder="Search masterpieces..." oninput="renderGrid()" class="border border-primary/25 bg-surface px-g-2 py-g-1 text-xs focus:border-primary focus:ring-0 outline-none min-w-[220px]" />
+        <select id="sortSelect" onchange="renderGrid()" class="border border-primary/25 bg-surface px-g-2 py-g-1 text-xs focus:border-primary focus:ring-0 outline-none">
+          <option value="featured">Sort: Featured</option>
+          <option value="price-asc">Price: Low to High</option>
+          <option value="price-desc">Price: High to Low</option>
+        </select>
+      </div>
+    </div>
+  </section>
+
+  <!-- Product Grid (strict 8px grid gaps) -->
+  <main class="max-w-[1360px] w-full mx-auto px-g-3 md:px-g-6 pb-g-12 flex-1">
+    <div id="gridLoader" class="text-center py-g-8 text-xs uppercase tracking-[0.25em] text-primary/70">Loading collection...</div>
+    <div id="collectionGrid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-g-3"></div>
+    <p id="emptyState" class="hidden text-center py-g-8 text-sm text-on-surface-variant italic">No pieces match your current filter.</p>
+  </main>
+
+  <!-- Product Modal -->
+  <div id="detailModal" class="fixed inset-0 z-[100] hidden items-center justify-center p-g-2 md:p-g-4">
+    <div class="absolute inset-0 bg-inverse-surface/75 backdrop-blur-sm" onclick="closeModal()"></div>
+    <div class="relative max-w-4xl w-full bg-surface-bright border border-primary/20 shadow-2xl grid grid-cols-1 md:grid-cols-2 overflow-hidden max-h-[90vh]">
+      <button onclick="closeModal()" class="absolute top-g-2 right-g-2 z-10 text-on-surface-variant hover:text-primary bg-surface/80 p-g-1"><span class="material-symbols-outlined">close</span></button>
+      <div class="bg-surface-container-low p-g-4 flex items-center justify-center">
+        <img id="mImg" src="" alt="" class="max-h-[60vh] object-contain shadow-xl" />
+      </div>
+      <div class="p-g-4 overflow-y-auto flex flex-col justify-between gap-g-3">
+        <div class="space-y-g-2">
+          <span id="mCat" class="text-[10px] uppercase tracking-[0.25em] text-primary font-semibold block"></span>
+          <h2 id="mTitle" class="font-display text-3xl text-on-background"></h2>
+          <p id="mPrice" class="font-display text-2xl text-primary"></p>
+          <p class="text-xs uppercase tracking-widest text-on-surface-variant/80">Dimension: <strong id="mDim" class="text-primary"></strong></p>
+          <div class="border-t border-primary/15 pt-g-2">
+            <p id="mDesc" class="text-sm text-on-surface-variant leading-relaxed"></p>
+          </div>
+        </div>
+        <button id="mAddBtn" class="w-full bg-primary text-white py-g-2 text-[11px] uppercase tracking-[0.2em] font-semibold hover:bg-primary-container transition-colors flex items-center justify-center gap-g-1">
+          Add to Gallery <span class="material-symbols-outlined text-base">arrow_right_alt</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="bg-inverse-surface text-primary-fixed py-g-6 px-g-3 md:px-g-6">
+    <div class="max-w-[1360px] mx-auto flex flex-col sm:flex-row items-center justify-between gap-g-2 text-[10px] uppercase tracking-[0.2em]">
+      <span class="opacity-60" data-site-key="footer_copyright">© 2026 KRISHNAMM JEWELLERS · KRISHNAMMJEWELLERS.COM</span>
+      <div class="flex items-center gap-g-3 opacity-50 hover:opacity-90 transition-opacity">
+        <a href="about.html">About Us</a>
+        <a href="contact.html">Contact</a>
+        <a href="varun-mangwani.html">Varun Mangwani</a>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.49.4/dist/umd/supabase.min.js"></script>
+  <script src="config.js"></script>
+  <script>
+    const cfg = window.KRISHNAM_CONFIG || {};
+    const sb = (window.supabase && cfg.SUPABASE_URL && cfg.SUPABASE_PUBLISHABLE_KEY)
+      ? window.supabase.createClient(cfg.SUPABASE_URL, cfg.SUPABASE_PUBLISHABLE_KEY)
+      : null;
+
+    let allProducts = [];
+    let activeCategory = 'ALL';
+    let whatsappNumber = '919351193752';
+    let showStockPublicly = false;
+    let cart = JSON.parse(localStorage.getItem('krishnam_cart_v5')) || [];
+    let selectedProduct = null;
+
+    function toggleCart(open) {
+      const d = document.getElementById('cartDrawer');
+      d.classList.toggle('translate-x-full', !open);
+    }
+
+    function updateCartUI() {
+      document.getElementById('cartCount').textContent = cart.length;
+      const box = document.getElementById('cartItems');
+      if (!cart.length) {
+        box.innerHTML = '<p class="text-xs italic text-on-surface-variant/60 text-center py-g-6">Your collection is empty.</p>';
+        document.getElementById('cartTotal').textContent = '₹0';
+        return;
+      }
+      box.innerHTML = cart.map(item => `
+        <div class="flex gap-g-2 p-g-2 bg-surface-container-low border border-primary/10 items-start">
+          <img src="${item.img}" class="w-14 h-16 object-cover shrink-0" alt="${item.name}">
+          <div class="flex-1 min-w-0">
+            <p class="text-[10px] uppercase tracking-wider font-semibold truncate">${item.name}</p>
+            <p class="text-[11px] text-primary font-semibold mt-1">${item.sizeInfo || item.dimensions || ''}</p>
+            <p class="text-xs font-bold mt-1">₹${Number(item.price).toLocaleString()}</p>
+          </div>
+          <button onclick="removeCart(${item.cartId})" class="text-red-700/60 hover:text-red-700"><span class="material-symbols-outlined text-sm">delete</span></button>
+        </div>
+      `).join('');
+      const total = cart.reduce((s, i) => s + (Number(i.price) || 0), 0);
+      document.getElementById('cartTotal').textContent = '₹' + total.toLocaleString();
+    }
+
+    function removeCart(cartId) {
+      cart = cart.filter(i => i.cartId !== cartId);
+      localStorage.setItem('krishnam_cart_v5', JSON.stringify(cart));
+      updateCartUI();
+    }
+
+    function checkoutWhatsApp() {
+      if (!cart.length) return;
+      const list = cart.map((i, idx) => `${idx + 1}. ${i.name} (${i.sizeInfo || i.dimensions}) - ₹${Number(i.price).toLocaleString()}`).join('\n');
+      const total = cart.reduce((s, i) => s + (Number(i.price) || 0), 0).toLocaleString();
+      const msg = encodeURIComponent(`Namaste Krishnamm Jewellers, I would like to inquire about:\n\n${list}\n\nTotal: ₹${total}`);
+      window.open(`https://wa.me/${whatsappNumber.replace(/\D/g, '')}?text=${msg}`, '_blank');
+    }
+
+    function renderFilters() {
+      const cats = ['ALL', ...new Set(allProducts.map(p => (p.category || 'HERITAGE').toUpperCase()))];
+      document.getElementById('categoryFilters').innerHTML = cats.map(cat => `
+        <button onclick="activeCategory='${cat}'; renderFilters(); renderGrid();"
+          class="px-g-2 py-g-1 text-[10px] uppercase tracking-[0.18em] font-semibold transition-colors ${activeCategory === cat ? 'bg-primary text-white' : 'border border-primary/25 text-primary hover:bg-primary/10'}">
+          ${cat}
+        </button>
+      `).join('');
+    }
+
+    function renderGrid() {
+      const q = (document.getElementById('searchInput').value || '').trim().toLowerCase();
+      const sort = document.getElementById('sortSelect').value;
+
+      let list = allProducts.filter(p => {
+        const catMatch = activeCategory === 'ALL' || (p.category || '').toUpperCase() === activeCategory;
+        const textMatch = !q || `${p.name} ${p.category} ${p.description || ''}`.toLowerCase().includes(q);
+        return catMatch && textMatch;
+      });
+
+      if (sort === 'price-asc') list.sort((a, b) => Number(a.price) - Number(b.price));
+      if (sort === 'price-desc') list.sort((a, b) => Number(b.price) - Number(a.price));
+
+      const grid = document.getElementById('collectionGrid');
+      const empty = document.getElementById('emptyState');
+      empty.classList.toggle('hidden', list.length > 0);
+
+      grid.innerHTML = list.map(p => {
+        const qty = (p.stock_quantity !== undefined && p.stock_quantity !== null) ? Number(p.stock_quantity) : 1;
+        const available = p.in_stock !== false && qty > 0;
+        const badge = showStockPublicly
+          ? (!available
+              ? '<span class="absolute top-g-1 right-g-1 bg-red-700 text-white text-[9px] uppercase tracking-wider px-g-1 py-0.5">Out of Stock</span>'
+              : (qty <= 2 ? `<span class="absolute top-g-1 right-g-1 bg-amber-700 text-white text-[9px] uppercase tracking-wider px-g-1 py-0.5">Only ${qty} Left</span>` : ''))
+          : '';
+        return `
+        <article onclick="openModal(${p.id})" class="group bg-surface-bright border border-primary/15 hover:border-primary/40 shadow-sm hover:shadow-xl transition-all cursor-pointer flex flex-col ${showStockPublicly && !available ? 'opacity-85' : ''}">
+          <div class="relative aspect-[3/4] bg-surface-container-low overflow-hidden">
+            <img src="${p.img}" alt="${p.name}" loading="lazy" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500 ${showStockPublicly && !available ? 'grayscale-[30%]' : ''}" />
+            <span class="absolute top-g-1 left-g-1 bg-inverse-surface/85 text-primary-fixed text-[9px] uppercase tracking-wider px-g-1 py-0.5">${p.dimensions || '36 x 48 in'}</span>
+            ${badge}
+          </div>
+          <div class="p-g-2 flex-1 flex flex-col justify-between gap-g-2 text-center">
+            <div>
+              <p class="text-[9px] uppercase tracking-[0.2em] text-primary/70 mb-1">${p.category || 'HERITAGE'}</p>
+              <h3 class="font-display text-lg text-on-background group-hover:text-primary transition-colors line-clamp-1">${p.name}</h3>
+            </div>
+            <div class="pt-g-1 border-t border-primary/10 flex items-center justify-between text-xs">
+              <span class="font-semibold text-primary">₹${Number(p.price).toLocaleString()}</span>
+              <span class="text-[10px] uppercase tracking-wider ${showStockPublicly && !available ? 'text-red-700' : 'text-primary/80'}">${showStockPublicly && !available ? 'Sold Out' : 'View →'}</span>
+            </div>
+          </div>
+        </article>
+      `}).join('');
+    }
+
+    function openModal(id) {
+      selectedProduct = allProducts.find(p => Number(p.id) === Number(id));
+      if (!selectedProduct) return;
+      document.getElementById('mImg').src = selectedProduct.img;
+      document.getElementById('mCat').textContent = selectedProduct.category || 'HERITAGE';
+      document.getElementById('mTitle').textContent = selectedProduct.name;
+      document.getElementById('mPrice').textContent = '₹' + Number(selectedProduct.price).toLocaleString();
+      document.getElementById('mDim').textContent = selectedProduct.dimensions || '36 x 48 in';
+      document.getElementById('mDesc').textContent = (selectedProduct.full_info && selectedProduct.full_info.story) || selectedProduct.description || '';
+      const qty = (selectedProduct.stock_quantity !== undefined && selectedProduct.stock_quantity !== null) ? Number(selectedProduct.stock_quantity) : 1;
+      const available = selectedProduct.in_stock !== false && qty > 0;
+      const addBtn = document.getElementById('mAddBtn');
+      addBtn.disabled = !available;
+      addBtn.className = available
+        ? 'w-full bg-primary text-white py-g-2 text-[11px] uppercase tracking-[0.2em] font-semibold hover:bg-primary-container transition-colors flex items-center justify-center gap-g-1'
+        : 'w-full bg-inverse-surface/30 text-on-surface-variant py-g-2 text-[11px] uppercase tracking-[0.2em] font-semibold cursor-not-allowed flex items-center justify-center gap-g-1';
+      addBtn.innerHTML = available
+        ? `Add to Gallery ${showStockPublicly && qty <= 2 ? `(Only ${qty} Left)` : ''} <span class="material-symbols-outlined text-base">arrow_right_alt</span>`
+        : 'Currently Out of Stock';
+      const modal = document.getElementById('detailModal');
+      modal.classList.remove('hidden');
+      modal.classList.add('flex');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeModal() {
+      const modal = document.getElementById('detailModal');
+      modal.classList.add('hidden');
+      modal.classList.remove('flex');
+      document.body.style.overflow = 'auto';
+    }
+
+    document.getElementById('mAddBtn').onclick = () => {
+      if (!selectedProduct) return;
+      cart.push({
+        ...selectedProduct,
+        sizeInfo: selectedProduct.dimensions || '36 x 48 in',
+        cartId: Date.now()
+      });
+      localStorage.setItem('krishnam_cart_v5', JSON.stringify(cart));
+      updateCartUI();
+      closeModal();
+      toggleCart(true);
+    };
+
+    (async function init() {
+      updateCartUI();
+      if (sb) {
+        try {
+          const [{ data: settings }, { data: prods }] = await Promise.all([
+            sb.from('site_settings').select('key, value'),
+            sb.from('products').select('*').order('id', { ascending: true })
+          ]);
+          if (Array.isArray(settings)) {
+            const map = Object.fromEntries(settings.map(r => [r.key, r.value]));
+            document.querySelectorAll('[data-site-key]').forEach(el => {
+              const k = el.getAttribute('data-site-key');
+              if (map[k]) el.textContent = map[k];
+            });
+            if (map.whatsapp_number) whatsappNumber = map.whatsapp_number;
+            showStockPublicly = String(map.show_stock_publicly) === 'true';
+          }
+          if (Array.isArray(prods)) allProducts = prods;
+        } catch (e) {
+          console.warn('Supabase load error:', e.message);
+        }
+      }
+      document.getElementById('gridLoader').classList.add('hidden');
+      renderFilters();
+      renderGrid();
+    })();
+  </script>
+</body>
+</html>
