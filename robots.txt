@@ -20,4 +20,4 @@ Allow: /
 User-agent: ClaudeBot
 Allow: /
 
-Sitemap: https://krishnammjewellers.com/sitemap.xml
+Sitemap: https://WWW.KRISHNAMPICHWAI.COM/sitemap.xml
